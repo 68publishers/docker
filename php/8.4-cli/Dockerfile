@@ -1,4 +1,4 @@
-FROM php:8.4.28-cli-alpine3.23 AS base
+FROM php:8.4.29-cli-alpine3.25 AS base
 
 LABEL maintainer="support@68publishers.io"
 WORKDIR /var/www/html
