@@ -1,4 +1,4 @@
-FROM php:8.4.28-zts-alpine3.23 AS base
+FROM php:8.4.29-zts-alpine3.25 AS base
 
 LABEL maintainer="support@68publishers.io"
 WORKDIR /var/www/html
